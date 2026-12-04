@@ -1,0 +1,29 @@
+# Dataset KAIST (trop lourd pour GitHub : à télécharger sur Mendeley)
+*.mat
+*.tdms
+*.tdms_index
+donnees/
+data/
+dataset/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Systeme / editeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fichiers LaTeX temporaires
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
